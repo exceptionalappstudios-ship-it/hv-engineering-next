@@ -1,8 +1,6 @@
-import Link from 'next/link';
-import Image from 'next/image';
-import { CONTACT } from '@/data/products';
+import { CONTACT } from '../data/products';
 import FooterDrift from './FooterDrift';
-import { asset } from '@/lib/asset';
+import { asset } from '../lib/asset';
 
 export default function Footer() {
   return (
@@ -10,9 +8,9 @@ export default function Footer() {
       <div className="wrap">
         <FooterDrift />
         <div className="fgrid">
-          <div><Link className="brand" href="/"><Image src={asset("/img/logo.svg")} alt="" width={42} height={38} /><span>HV ENGINEERING<small>MATERIAL HANDLING · STORAGE</small></span></Link><p>Material handling equipment and storage systems, designed and built in Vadodara since 2017.</p></div>
-          <div><h4>Products</h4><Link href="/#products">Conveyors</Link><Link href="/#products">Goods lifts</Link><Link href="/#products">Racks &amp; storage</Link><Link href="/#products">Workstations &amp; trolleys</Link></div>
-          <div><h4>Company</h4><Link href="/#about">About us</Link><Link href="/#process">How we work</Link><Link href="/#floor">Shop floor</Link><Link href="/#contact">Contact</Link></div>
+          <div><a className="brand" href="#top"><img src={asset("/img/logo.svg")} alt="" width={42} height={38} /><span>HV ENGINEERING<small>MATERIAL HANDLING · STORAGE</small></span></a><p>Material handling equipment and storage systems, designed and built in Vadodara since 2017.</p></div>
+          <div><h4>Products</h4><a href="#products">Conveyors</a><a href="#products">Goods lifts</a><a href="#products">Racks &amp; storage</a><a href="#products">Workstations &amp; trolleys</a></div>
+          <div><h4>Company</h4><a href="#about">About us</a><a href="#process">How we work</a><a href="#floor">Shop floor</a><a href="#contact">Contact</a></div>
           <div><h4>Reach us</h4><p>{CONTACT.phone1}<br />{CONTACT.phone2}<br />{CONTACT.email}</p></div>
         </div>
         <div className="fbot">

@@ -1,6 +1,5 @@
-'use client';
 import { useState } from 'react';
-import { CONTACT, PRODUCTS } from '@/data/products';
+import { CONTACT, PRODUCTS } from '../data/products';
 import Arrow from './Arrow';
 
 const Icon = ({ d }: { d: string }) => <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d={d} /></svg></i>;

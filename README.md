@@ -1,31 +1,31 @@
-# HV Engineering — Next.js redesign
+# HV Engineering — React redesign (Vite)
 
-Dark, animated redesign of hvengineering.in built with Next.js 16 (App Router, TypeScript).
+Dark, animated redesign of hvengineering.in as a single-page React app. The production build is a plain static folder with relative paths, so it runs from any folder, sub-path or static host with no server and no configuration.
 
 ## Stack
-- **Next.js 16** with Cache Components; every route is prerendered as static HTML.
-- **GSAP + ScrollTrigger** (`@gsap/react` `useGSAP` hook) for the preloader, hero reveal, counters, pinned horizontal gallery, process line and parallax.
-- **Lenis** (`lenis/react`) for smooth scrolling, synced to GSAP's ticker in `src/components/SmoothScroll.tsx`.
-- **Three.js + React Three Fiber + drei** for the 3D roller conveyor in the hero (`src/components/Conveyor3D.tsx`).
+- **Vite 8 + React 19 + TypeScript**
+- **GSAP + ScrollTrigger** (`@gsap/react`) for the preloader, hero reveal, counters, pinned horizontal gallery, process line and parallax.
+- **Lenis** smooth scrolling, synced to GSAP's ticker in `src/components/SmoothScroll.tsx`.
+- **Three.js + React Three Fiber + drei** for the 3D roller conveyor in the hero (`src/components/Conveyor3D.tsx`, lazy-loaded).
 - **Framer Motion** for the product filter layout animation and the spec modal.
-- `next/font` self-hosts Sora, DM Sans and JetBrains Mono. `next/image` serves the client's photos from `public/img`.
+- Google Fonts (Sora, DM Sans, JetBrains Mono) linked from `index.html`.
 
-## Deploy
-Every push to `main` runs `.github/workflows/pages.yml`, which builds a static export with `BASE_PATH=/hv-engineering-next` and deploys it to GitHub Pages. The config is in `next.config.ts`; `src/lib/asset.ts` prefixes image paths with the base path.
+## Routing
+Hash-based, in `src/App.tsx`: `#belt-conveyors` (any product slug) shows that product's page; any other hash (`#products`, `#contact`) scrolls to that section of the home page.
 
 ## Run
 ```bash
 npm install
-npm run dev      # http://localhost:3000
-npm run build && npm start
+npm run dev        # http://localhost:5173
+npm run build      # outputs dist/
+npm run preview
 ```
+Upload the contents of `dist/` to any static host (Hostinger, Netlify, Cloudflare Pages, an S3 bucket) and it works as is.
 
 ## Where things are
-- `src/data/products.ts` — the 18 products, families, specs, contact details. Edit here; the grid, modal, select and detail pages all read from it.
-- `src/app/page.tsx` — home page, composed from `src/components/*`.
-- `src/app/products/[slug]/page.tsx` — one static page per product with metadata and related products.
-- `src/app/globals.css` — all styling, tokens in `:root`.
+- `src/data/products.ts` — the 18 products, families, specs, contact details.
+- `src/components/*` — one component per section.
+- `src/index.css` — all styling, tokens in `:root`.
 
 ## Not done yet
-- The enquiry form prepares a WhatsApp link and a mailto link; it does not post to a server. Add a Route Handler (`src/app/api/enquiry/route.ts`) with an email provider when deploying.
-- No analytics, no sitemap, no CMS. Products live in a TypeScript file by design for this demo.
+- The enquiry form prepares a WhatsApp link and a mailto link; it does not post to a server.

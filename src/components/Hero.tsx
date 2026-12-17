@@ -1,8 +1,5 @@
-'use client';
-import { useRef } from 'react';
+import { Suspense, lazy, useRef } from 'react';
 import { useReducedMotion } from 'framer-motion';
-import Link from 'next/link';
-import dynamic from 'next/dynamic';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import Arrow from './Arrow';
@@ -10,7 +7,7 @@ import Magnetic from './Magnetic';
 import { useIntro } from './Intro';
 
 gsap.registerPlugin(useGSAP);
-const Conveyor3D = dynamic(() => import('./Conveyor3D'), { ssr: false });
+const Conveyor3D = lazy(() => import('./Conveyor3D'));
 
 export default function Hero() {
   const { ready } = useIntro();
@@ -39,15 +36,15 @@ export default function Hero() {
           </h1>
           <p className="lede">Conveyors, goods lifts, racks and assembly lines, designed and fabricated in-house at Vadodara for chemical, pharmaceutical and fabrication plants across India.</p>
           <div className="cta">
-            <Magnetic><Link className="btn btn-primary" href="/#contact">Request a quote <Arrow /></Link></Magnetic>
-            <Magnetic><Link className="btn btn-ghost" href="/#products">Explore 18 products</Link></Magnetic>
+            <Magnetic><a className="btn btn-primary" href="#contact">Request a quote <Arrow /></a></Magnetic>
+            <Magnetic><a className="btn btn-ghost" href="#products">Explore 18 products</a></Magnetic>
           </div>
           <div className="chips">
-            {['Conveyors', 'Goods lifts', 'Racks & storage', 'Workstations', 'Trolleys'].map((c) => <Link key={c} href="/#products">{c}</Link>)}
+            {['Conveyors', 'Goods lifts', 'Racks & storage', 'Workstations', 'Trolleys'].map((c) => <a key={c} href="#products">{c}</a>)}
           </div>
         </div>
         <div className="hero-art" aria-hidden="true">
-          <Conveyor3D reduce={reduce} />
+          <Suspense fallback={null}><Conveyor3D reduce={reduce} /></Suspense>
           <div className="hero-tag t1">Roller pitch<b>300 mm</b></div>
           <div className="hero-tag t2">Frame<b>Powder-coated MS</b></div>
           <div className="hero-tag t3">Built &amp; tested<b>Vadodara works</b></div>

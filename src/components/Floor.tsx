@@ -1,10 +1,8 @@
-'use client';
 import { useRef } from 'react';
-import Image from 'next/image';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { asset } from '@/lib/asset';
+import { asset } from '../lib/asset';
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const SHOTS = [['banner1', 'Assembly line', 'Twin-lane belt line with workstations'], ['banner2', 'FIFO rack', 'Gravity flow racks for line-side feeding'], ['banner3', 'Industrial rack', 'Heavy-duty pallet racking'], ['banner4', 'Trolleys', 'Custom material handling trolleys'], ['banner5', 'Palletize conveyor', 'Pallet handling into dispatch'], ['banner6', 'Tow-line conveyor', 'Floor chain towing paced carts'], ['banner9', 'Wire rope goods lift', 'Caged goods lifts across floors']];
@@ -31,7 +29,7 @@ export default function Floor() {
       <div className="hscroll"><div className="track">
         {SHOTS.map(([f, k, t], i) => (
           <figure className="shot" key={f}>
-            <Image src={asset(`/img/${f}.webp`)} alt={t} fill sizes="(max-width:900px) 82vw, 640px" />
+            <img src={asset(`/img/${f}.webp`)} alt={t} />
             <figcaption className="cap"><div><span>{k}</span><br /><b>{t}</b></div><small>{String(i + 1).padStart(2, '0')} / {String(SHOTS.length).padStart(2, '0')}</small></figcaption>
           </figure>
         ))}

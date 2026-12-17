@@ -1,4 +1,4 @@
-import { CONTACT } from '@/data/products';
+import { CONTACT } from '../data/products';
 export default function WhatsApp() {
   return (
     <a className="wa" href={`https://wa.me/${CONTACT.phone1Raw}`} target="_blank" rel="noopener">

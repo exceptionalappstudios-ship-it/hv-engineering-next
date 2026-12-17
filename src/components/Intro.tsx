@@ -1,4 +1,3 @@
-'use client';
 import { createContext, useContext, useState } from 'react';
 
 const Ctx = createContext<{ ready: boolean; setReady: (v: boolean) => void }>({ ready: false, setReady: () => {} });

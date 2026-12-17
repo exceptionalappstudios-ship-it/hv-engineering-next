@@ -1,4 +1,3 @@
-'use client';
 import { useMemo, useRef } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { ContactShadows, Float, Grid } from '@react-three/drei';

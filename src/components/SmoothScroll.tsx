@@ -1,4 +1,3 @@
-'use client';
 import { ReactLenis, useLenis } from 'lenis/react';
 import { useEffect } from 'react';
 import gsap from 'gsap';

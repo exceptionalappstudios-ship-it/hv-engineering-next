@@ -1,11 +1,9 @@
-'use client';
 import { useRef } from 'react';
-import Image from 'next/image';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Reveal from './Reveal';
-import { asset } from '@/lib/asset';
+import { asset } from '../lib/asset';
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 export default function About() {
@@ -18,7 +16,7 @@ export default function About() {
     <section className="about" id="about" ref={scope}>
       <div className="wrap">
         <Reveal className="pic">
-          <Image src={asset("/img/director.webp")} alt="Hiren Chauhan, proprietor of HV Engineering" fill sizes="(max-width:900px) 100vw, 560px" style={{ objectFit: 'cover', transform: 'scale(1.1)' }} />
+          <img src={asset("/img/director.webp")} alt="Hiren Chauhan, proprietor of HV Engineering" style={{ objectFit: 'cover', transform: 'scale(1.1)' }} />
           <div className="quote"><b>“Quality with integrity.”</b><span>Hiren Chauhan · Proprietor</span></div>
         </Reveal>
         <div>
