@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { PRODUCTS, FAMILIES, getProduct } from '@/data/products';
 import Arrow from '@/components/Arrow';
+import { asset } from '@/lib/asset';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -25,7 +26,7 @@ export default async function ProductPage({ params }: Props) {
       <div className="wrap">
         <nav className="crumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/#products">Products</Link><span>/</span><span>{String(i + 1).padStart(2, '0')} / {PRODUCTS.length}</span></nav>
         <div className="top">
-          <div className="img"><Image src={`/img/products/${p.slug}.webp`} alt={p.name} fill priority sizes="(max-width:900px) 100vw, 700px" /></div>
+          <div className="img"><Image src={asset(`/img/products/${p.slug}.webp`)} alt={p.name} fill priority sizes="(max-width:900px) 100vw, 700px" /></div>
           <div>
             <p className="eyebrow">{FAMILIES[p.family]}</p>
             <h1>{p.name}</h1>
@@ -45,7 +46,7 @@ export default async function ProductPage({ params }: Props) {
             <p className="eyebrow">More {FAMILIES[p.family].toLowerCase()}</p>
             <h2>Often specified together.</h2>
             <div className="rgrid">
-              {related.map((r) => <Link key={r.slug} className="rcard" href={`/products/${r.slug}`}><Image src={`/img/products/${r.slug}.webp`} alt={r.name} fill sizes="(max-width:560px) 100vw, 400px" /><span>{r.name}</span></Link>)}
+              {related.map((r) => <Link key={r.slug} className="rcard" href={`/products/${r.slug}`}><Image src={asset(`/img/products/${r.slug}.webp`)} alt={r.name} fill sizes="(max-width:560px) 100vw, 400px" /><span>{r.name}</span></Link>)}
             </div>
           </div>
         )}

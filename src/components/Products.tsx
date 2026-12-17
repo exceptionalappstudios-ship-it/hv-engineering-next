@@ -36,7 +36,7 @@ export default function Products() {
                 <motion.button key={p.slug} layout type="button" className="pcard" aria-label={`${p.name}: open details`}
                   initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: .96 }} transition={{ duration: .4, ease: [.22, 1, .36, 1] }}
                   onClick={() => setOpen(p)}>
-                  <Image src={`/img/products/${p.slug}.webp`} alt={p.name} fill sizes="(max-width:600px) 100vw, (max-width:1000px) 50vw, 400px" />
+                  <Image src={asset(`/img/products/${p.slug}.webp`)} alt={p.name} fill sizes="(max-width:600px) 100vw, (max-width:1000px) 50vw, 400px" />
                   <div className="shade" />
                   <span className="no">{String(i + 1).padStart(2, '0')} / {PRODUCTS.length}</span>
                   <span className="fam">{FAMILIES[p.family]}</span>
@@ -55,7 +55,7 @@ export default function Products() {
             <div className="bg" onClick={() => setOpen(null)} />
             <motion.div className="box" initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 20, opacity: 0 }} transition={{ duration: .45, ease: [.22, 1, .36, 1] }}>
               <button className="close" aria-label="Close" autoFocus onClick={() => setOpen(null)}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
-              <div style={{ position: 'relative', minHeight: 320 }}><Image src={`/img/products/${open.slug}.webp`} alt={open.name} fill sizes="50vw" style={{ objectFit: 'cover' }} /></div>
+              <div style={{ position: 'relative', minHeight: 320 }}><Image src={asset(`/img/products/${open.slug}.webp`)} alt={open.name} fill sizes="50vw" style={{ objectFit: 'cover' }} /></div>
               <div className="txt">
                 <p className="eyebrow">{FAMILIES[open.family]}</p>
                 <h3 id="m-name">{open.name}</h3>
@@ -77,6 +77,7 @@ export default function Products() {
 }
 
 import { useEffect } from 'react';
+import { asset } from '@/lib/asset';
 function EscClose({ onClose, active }: { onClose: () => void; active: boolean }) {
   useEffect(() => {
     if (!active) return;

@@ -10,6 +10,9 @@ Dark, animated redesign of hvengineering.in built with Next.js 16 (App Router, T
 - **Framer Motion** for the product filter layout animation and the spec modal.
 - `next/font` self-hosts Sora, DM Sans and JetBrains Mono. `next/image` serves the client's photos from `public/img`.
 
+## Deploy
+Every push to `main` runs `.github/workflows/pages.yml`, which builds a static export with `BASE_PATH=/hv-engineering-next` and deploys it to GitHub Pages. The config is in `next.config.ts`; `src/lib/asset.ts` prefixes image paths with the base path.
+
 ## Run
 ```bash
 npm install
