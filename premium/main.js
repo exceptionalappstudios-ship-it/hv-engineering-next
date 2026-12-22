@@ -3,7 +3,7 @@
   const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ok = typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined';
-  if (ok) gsap.registerPlugin(ScrollTrigger);
+  if (ok) { gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true }); }
 
   /* smooth scroll synced with ScrollTrigger */
   let lenis = null;
@@ -45,9 +45,9 @@
 
   /* fly-through sequence */
   const fly = $('.fly'), scenes = $$('.fly .scene'), caps = $$('.fly .cap'), cur = $('.fly .counter .cur'), bar = $('.fly .counter .bar i');
-  if (!fly) { /* no sequence on this page */ } else if (ok && !reduce && innerWidth > 700) {
+  if (!fly) { /* no sequence on this page */ } else if (ok && !reduce) {
     const n = scenes.length, step = 1, hold = 0.55;
-    const tl = gsap.timeline({ scrollTrigger: { trigger: fly, start: 'top top', end: () => '+=' + (n * 100) + '%', pin: true, scrub: 1, anticipatePin: 1, onUpdate(s) { const i = Math.min(n - 1, Math.floor(s.progress * n + 0.001)); cur.textContent = String(i + 1).padStart(2, '0'); bar.style.height = (s.progress * 100) + '%'; } } });
+    const tl = gsap.timeline({ scrollTrigger: { trigger: fly, start: 'top top', end: () => '+=' + (n * 100) + '%', pin: true, scrub: 1, anticipatePin: 1, onUpdate(s) { const i = Math.min(n - 1, Math.floor(s.progress * n + 0.001)); cur.textContent = String(i + 1).padStart(2, '0'); bar.style.setProperty('--p', s.progress); } } });
     for (let i = 0; i < n - 1; i++) {
       const at = i * (step + hold) + hold;
       tl.to(scenes[i].querySelector('img'), { scale: 1.7, duration: step, ease: 'power2.in' }, at)
@@ -61,9 +61,7 @@
   } else {
     scenes.forEach((s) => { s.style.clipPath = 'none'; s.style.opacity = 1; });
     caps.forEach((c) => (c.style.opacity = 1));
-    if (innerWidth <= 700) { // mobile: interleave caption under each scene
-      scenes.forEach((s, i) => s.after(caps[i]));
-    }
+    scenes.forEach((s, i) => s.after(caps[i])); // reduced motion: a plain stack of scene + caption
   }
 
   /* counters */

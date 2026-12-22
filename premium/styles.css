@@ -86,15 +86,26 @@ section{position:relative}
 .fly .cap+.cap{opacity:0}
 .fly .counter{position:absolute;right:40px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:16px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--muted);z-index:3}
 .fly .counter .cur{color:var(--paper)}
-.fly .counter .bar{width:1px;height:140px;background:var(--line);position:relative}.fly .counter .bar i{position:absolute;left:0;top:0;width:100%;height:0;background:var(--gold)}
+.fly .counter .bar{width:1px;height:140px;background:var(--line);position:relative}.fly .counter .bar i{position:absolute;left:0;top:0;width:100%;height:calc(var(--p,0)*100%);background:var(--gold)}
 .fly .hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-family:var(--mono);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);z-index:3}
 @media (max-width:900px){.fly .cap .wrap{grid-template-columns:1fr;gap:18px}.fly .cap .specs{justify-self:start;gap:28px}.fly .counter{right:18px}.fly .cap{padding-bottom:70px}.fly .hint{display:none}}
-/* mobile: the sequence becomes a vertical stack */
+/* phones: the pinned sequence runs too, with a compact caption */
 @media (max-width:700px){
-  .fly{height:auto;background:var(--ink)}
-  .fly .scene{position:relative;height:72svh;clip-path:none!important;opacity:1!important;transform:none!important}
-  .fly .scene img{transform:none!important}
-  .fly .cap{position:relative;opacity:1!important;transform:none!important;padding:26px 0 54px}
+  .fly .cap{padding-bottom:28px}
+  .fly .cap h2{font-size:clamp(30px,9vw,40px)}
+  .fly .cap p{font-size:14px;max-width:34ch}
+  .fly .cap .specs{gap:22px;margin-top:6px}
+  .fly .cap .specs b{font-size:38px}
+  .fly .scene::after{background:linear-gradient(0deg,rgba(11,11,13,.95) 0%,rgba(11,11,13,.55) 45%,rgba(11,11,13,0) 75%)}
+  .fly .counter{display:flex;right:16px;top:96px;bottom:auto;transform:none;flex-direction:row;gap:10px;font-size:10px}
+  .fly .counter .bar{width:60px;height:1px}.fly .counter .bar i{height:100%;width:calc(var(--p,0)*100%)}
+  .fly .hint{display:none}
+}
+/* reduced motion: a plain stack */
+@media (prefers-reduced-motion:reduce){
+  .fly{height:auto}
+  .fly .scene{position:relative;height:72svh;clip-path:none!important;opacity:1!important}
+  .fly .cap{position:relative;opacity:1!important;padding:26px 0 54px}
   .fly .counter,.fly .hint{display:none}
 }
 
