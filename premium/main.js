@@ -45,7 +45,7 @@
 
   /* fly-through sequence */
   const fly = $('.fly'), scenes = $$('.fly .scene'), caps = $$('.fly .cap'), cur = $('.fly .counter .cur'), bar = $('.fly .counter .bar i');
-  if (ok && !reduce && innerWidth > 700) {
+  if (!fly) { /* no sequence on this page */ } else if (ok && !reduce && innerWidth > 700) {
     const n = scenes.length, step = 1, hold = 0.55;
     const tl = gsap.timeline({ scrollTrigger: { trigger: fly, start: 'top top', end: () => '+=' + (n * 100) + '%', pin: true, scrub: 1, anticipatePin: 1, onUpdate(s) { const i = Math.min(n - 1, Math.floor(s.progress * n + 0.001)); cur.textContent = String(i + 1).padStart(2, '0'); bar.style.height = (s.progress * 100) + '%'; } } });
     for (let i = 0; i < n - 1; i++) {
@@ -106,7 +106,25 @@
       out.classList.add('show'); form.reset();
     });
   }
-  wire($('#enquiry'), $('#sent')); wire($('#panel-form'), $('#p-sent'));
+  if ($('#enquiry')) wire($('#enquiry'), $('#sent'));
+  if ($('#panel-form')) wire($('#panel-form'), $('#p-sent'));
+
+  /* career application: builds an email with the details; the resume is attached by the applicant */
+  const app = $('#apply-form');
+  if (app) app.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const d = new FormData(app), v = (k) => String(d.get(k) || '').trim();
+    const file = app.querySelector('input[type=file]'), fname = file && file.files[0] ? file.files[0].name : '';
+    const subject = `Application: ${v('position') || 'Open position'} - ${v('fname')} ${v('lname')}`.trim();
+    const text = `Hello HV Engineering,\n\nI would like to apply for the position of ${v('position') || '(not specified)'}.\n\nName: ${v('fname')} ${v('lname')}\nPhone: ${v('phone')}\nEmail: ${v('email')}\n\n${v('message')}\n\nResume: ${fname ? fname + ' (attached)' : 'attached'}`;
+    const mail = 'mailto:info@hvengineering.in?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+    const wa = 'https://wa.me/919574221355?text=' + encodeURIComponent(text.replace(/\n/g, ' '));
+    const out = $('#a-sent');
+    out.innerHTML = `Your application is ready. <a href="${mail}">Send it by email to info@hvengineering.in</a>${fname ? ' and attach <em>' + fname.replace(/</g, '&lt;') + '</em> to the message' : ''}, or send the details on <a href="${wa}" target="_blank" rel="noopener">WhatsApp</a> and share the resume there. If neither link opens here, copy this text:<br><em>${text.replace(/</g, '&lt;').replace(/\n/g, '<br>')}</em>`;
+    out.classList.add('show'); app.reset(); $('#a-file').textContent = 'Upload your resume (PDF or DOC)';
+  });
+  const fin = $('#f-resume');
+  if (fin) fin.addEventListener('change', () => { $('#a-file').textContent = fin.files[0] ? fin.files[0].name : 'Upload your resume (PDF or DOC)'; });
 
   $('#year').textContent = new Date().getFullYear();
 })();

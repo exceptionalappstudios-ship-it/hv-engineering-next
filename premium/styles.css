@@ -222,3 +222,29 @@ footer{padding:70px 0 30px;border-top:1px solid var(--line)}
 .wa{position:fixed;right:24px;bottom:24px;z-index:60;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.4)}.wa svg{width:26px;height:26px;fill:#fff}
 .rv{will-change:transform,opacity}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.hero h1 .l span,#loader .word span{transform:none}.fly .scene{position:relative;height:80svh;clip-path:none!important;opacity:1!important}.fly{height:auto}.fly .cap{position:relative;opacity:1!important}}
+
+/* career page */
+.hero-sm{height:72svh;min-height:520px}
+.hero-sm h1{font-size:clamp(48px,8vw,120px)}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.role{border:1px solid var(--line);background:var(--ink-2);padding:30px;display:flex;flex-direction:column;gap:18px;transition:border-color .3s,transform .5s var(--ease)}
+.role:hover{border-color:var(--gold);transform:translateY(-4px)}
+.role .meta{display:flex;gap:10px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.role .meta span{border:1px solid var(--line);padding:6px 10px}
+.role .meta span.gold{color:var(--gold);border-color:rgba(201,162,78,.5)}
+.role p{color:var(--muted);font-size:14px;flex:1}
+.role ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px}
+.role li{display:flex;gap:10px;align-items:baseline}.role li::before{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);flex:0 0 auto;position:relative;top:-2px}
+.role .btn{align-self:flex-start}
+@media (max-width:900px){.roles{grid-template-columns:1fr}}
+.apply{background:var(--ink-2);border-top:1px solid var(--line)}
+.apply .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start}
+.apply h2{margin:18px 0 20px}
+.file{display:grid;gap:8px}
+.file .drop{border:1px dashed rgba(201,162,78,.5);padding:22px 16px;text-align:center;color:var(--muted);font-family:var(--body);font-size:14px;cursor:pointer;transition:border-color .3s,background .3s;position:relative}
+.file .drop:hover{border-color:var(--gold);background:rgba(201,162,78,.06)}
+.file input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.perks{display:grid;gap:14px;margin-top:30px}
+.perks div{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;color:var(--muted);font-size:15px}
+.perks b{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:500}
+@media (max-width:900px){.apply .wrap{grid-template-columns:1fr}}
