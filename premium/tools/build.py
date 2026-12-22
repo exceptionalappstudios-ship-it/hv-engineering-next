@@ -19,7 +19,7 @@ def header(b, active=''):
         tabs.append(f'<button class="mtab{" active" if i == 0 else ""}" data-fam="{k}" role="tab" aria-selected="{"true" if i == 0 else "false"}"><span class="no">0{i+1}</span><b>{esc(f["name"])}</b><small>{len(items)} products</small></button>')
         cards = ''.join(f'<a class="mitem" href="{b}products/{p["slug"]}.html"><img src="{b}img/products/{p["slug"]}.webp" alt="" loading="lazy"><span><b>{esc(p["name"])}</b><small>{esc(p["short"])}</small></span></a>' for p in items)
         panes.append(f'<div class="mpane{" active" if i == 0 else ""}" data-fam="{k}" role="tabpanel"><div class="mgrid">{cards}</div><div class="mfeat"><img src="{b}img/render/{f["render"]}.webp" alt=""><div><p class="eyebrow">{esc(f["name"])}</p><h3>{esc(f["line"])}</h3><a class="btn btn-line" href="{b}products.html#{k}">View family {ARROW}</a></div></div></div>')
-    links = [('index.html', 'Home', 'home'), ('products.html', 'Products', 'products'), ('index.html#manufacturing', 'Manufacturing', ''), ('index.html#projects', 'Projects', ''), ('index.html#process', 'How we work', ''), ('career.html', 'Career', 'career'), ('index.html#contact', 'Contacts', '')]
+    links = [('index.html', 'Home', 'home'), ('products.html', 'Products', 'products'), ('about.html', 'About us', 'about'), ('career.html', 'Career', 'career'), ('index.html#contact', 'Contacts', '')]
     menu = ''
     for href, t, key in links:
         if key == 'products':
@@ -29,7 +29,7 @@ def header(b, active=''):
     mobile_fams = ''.join(f'<details><summary>{esc(f["name"])}</summary>' + ''.join(f'<a href="{b}products/{p["slug"]}.html">{esc(p["name"])}</a>' for p in P if p['family'] == k) + '</details>' for k, f in FAM.items())
     return f'''<header class="nav">
   <div class="wrap">
-    <a class="brand" href="{b}index.html" aria-label="HV Engineering home"><img src="{b}img/logo.svg" alt=""><span><b>HV Engineering</b><small>VADODARA · SINCE 2017</small></span></a>
+    <a class="brand" href="{b}index.html" aria-label="HV Engineering home"><img src="{b}img/logo-mark.svg" alt="" width="40" height="40"><span><b>HV Engineering</b></span></a>
     <nav class="menu" aria-label="Main">{menu}</nav>
     <div class="phone"><b>+91 95742 21355</b>info@hvengineering.in</div>
     <button class="btn btn-line open-panel" type="button">Request a quote</button>
@@ -42,18 +42,18 @@ def header(b, active=''):
     </div>
   </div>
 </header>
-<nav class="mobile" id="mobile-menu" aria-label="Mobile"><a href="{b}index.html">Home</a><div class="mob-products"><span>Products</span>{mobile_fams}</div><a href="{b}index.html#manufacturing">Manufacturing</a><a href="{b}index.html#projects">Projects</a><a href="{b}index.html#process">How we work</a><a href="{b}career.html">Career</a><a href="{b}index.html#contact">Contacts</a></nav>'''
+<nav class="mobile" id="mobile-menu" aria-label="Mobile"><a href="{b}index.html">Home</a><div class="mob-products"><span>Products</span>{mobile_fams}</div><a href="{b}career.html">Career</a><a href="{b}index.html#contact">Contacts</a></nav>'''
 
 def footer(b):
     return f'''<footer>
   <div class="wrap">
     <div class="fgrid">
-      <div><a class="brand" href="{b}index.html"><img src="{b}img/logo.svg" alt=""><span><b>HV Engineering</b><small>MATERIAL HANDLING · STORAGE</small></span></a><p style="margin-top:16px">Material handling equipment and storage systems, designed and built in Vadodara since 2017.</p></div>
+      <div><a class="brand" href="{b}index.html"><img src="{b}img/logo-mark.svg" alt="" width="40" height="40"><span><b>HV Engineering</b><small>MATERIAL HANDLING · STORAGE</small></span></a><p style="margin-top:16px">Material handling equipment and storage systems, designed and built in Vadodara.</p></div>
       <div><h4>Products</h4>{''.join(f'<a href="{b}products.html#{k}">{esc(f["name"])}</a>' for k, f in FAM.items())}</div>
-      <div><h4>Company</h4><a href="{b}index.html#manufacturing">Manufacturing</a><a href="{b}index.html#projects">Projects</a><a href="{b}index.html#process">How we work</a><a href="{b}career.html">Career</a><a href="{b}index.html#contact">Contacts</a></div>
+      <div><h4>Company</h4><a href="{b}about.html">About us</a><a href="{b}index.html#manufacturing">Manufacturing</a><a href="{b}index.html#projects">Projects</a><a href="{b}index.html#process">How we work</a><a href="{b}career.html">Career</a><a href="{b}index.html#contact">Contacts</a></div>
       <div><h4>Reach us</h4><p>+91 95742 21355<br>+91 96015 08327<br>info@hvengineering.in</p></div>
     </div>
-    <div class="fbot"><span>© <span id="year"></span> HV Engineering. Design concept.</span><span>Makarpura GIDC, Vadodara, Gujarat, India</span></div>
+    <div class="fbot"><span>© <span id="year"></span> HV Engineering. All rights reserved.</span><span>POR GIDC, Vadodara, Gujarat, India</span></div>
   </div>
 </footer>'''
 
@@ -149,6 +149,56 @@ def product_page(i, p):
 <div class="light" id="light" role="dialog" aria-modal="true" aria-label="Photo"><div class="bg"></div><figure><img src="" alt=""><figcaption></figcaption></figure><button class="close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>'''
     return shell(b, f"{p['name']} | HV Engineering", p['blurb'], body, 'products', p['loader'])
 
+def about_page():
+    b = ''; A = D['about']
+    story = ''.join(f'<p>{esc(x)}</p>' for x in A['story'])
+    team = ''.join(f'<div class="tcard rv"><div class="tpic"><img src="img/team/{m["img"]}.webp" alt="{esc(m["name"])}" loading="lazy"></div><div><p class="eyebrow">{esc(m["role"])}</p><h3>{esc(m["name"])}</h3><p>{esc(m["bio"])}</p></div></div>' for m in A['team'])
+    body = f'''<section class="hero hero-sm">
+  <div class="bg"><img src="img/photo/banner3.webp" alt="Industrial racking installed by HV Engineering" fetchpriority="high"></div>
+  <div class="wrap">
+    <p class="eyebrow">About us · Our company</p>
+    <h1><span class="l"><span>About us</span></span></h1>
+    <p class="lede">{esc(A['lede'])}</p>
+    <div class="cta"><a class="btn btn-gold" href="#team">Meet the team {ARROW}</a><a class="btn btn-line" href="products.html">Browse products</a></div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="pcols">
+      <div class="rv"><p class="eyebrow">Our company</p><h2>{esc(A['headline'])}</h2><div class="copy">{story}</div></div>
+      <div class="rv"><div class="facts">{''.join(f'<div><b>{esc(k)}</b><span>{esc(v)}</span></div>' for k, v in A['facts'])}</div></div>
+    </div>
+  </div>
+</section>
+<section class="motto">
+  <div class="wrap">
+    <div class="rv"><p class="eyebrow">Our motto</p><h2>Quality with integrity</h2></div>
+    <div class="vm">
+      <div class="vcard rv"><span class="no">01</span><h3>Our vision</h3><p>{esc(A['vision'])}</p></div>
+      <div class="vcard rv"><span class="no">02</span><h3>Our mission</h3><p>{esc(A['mission'])}</p></div>
+    </div>
+  </div>
+</section>
+<section class="sec desk" id="director">
+  <div class="wrap">
+    <div class="dpic rv"><img src="img/team/director.webp" alt="{esc(A['director']['name'])}, proprietor of HV Engineering" style="object-position:72% 50%"><div class="tag"><b>{esc(A['director']['name'])}</b><span>{esc(A['director']['role'])}</span></div></div>
+    <div class="rv">
+      <p class="eyebrow">Director's desk</p>
+      <h2>{esc(A['director']['headline'])}</h2>
+      <blockquote>{esc(A['director']['quote'])}</blockquote>
+      <div class="copy">{''.join(f'<p>{esc(x)}</p>' for x in A['director']['bio'])}</div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="team">
+  <div class="wrap">
+    <div class="head rv"><div><p class="eyebrow">Our team</p><h2>As strong as our workforce</h2></div><p class="lede">{esc(A['team_intro'])}</p></div>
+    <div class="team-grid">{team}</div>
+  </div>
+</section>
+<section class="band"><div class="wrap rv"><p class="eyebrow" style="justify-content:center">Work with us</p><h2>Tell us what needs to move</h2><button class="btn btn-gold open-panel" type="button">Request a quote {ARROW}</button></div></section>'''
+    return shell(b, 'About us | HV Engineering', A['lede'], body, 'about', 'ABOUT')
+
 def products_index():
     b = ''
     secs = ''
@@ -192,6 +242,7 @@ if __name__ == '__main__':
     for i, p in enumerate(P):
         (ROOT / 'products' / f"{p['slug']}.html").write_text(product_page(i, p))
     (ROOT / 'products.html').write_text(products_index())
+    (ROOT / 'about.html').write_text(about_page())
     patch_existing('index.html', 'home'); patch_existing('career.html', 'career')
     v = stamp_assets()
     print('built', len(P), 'product pages + products.html; patched index.html and career.html; asset version', v)
