@@ -1,0 +1,1135 @@
+{
+ "families": {
+  "conveyor": {
+   "name": "Conveyors",
+   "line": "Move it from A to B without hands",
+   "desc": "Belt, roller, overhead, tow-line, chain and slat, truck loading, ball tables, palletize and complete assembly lines.",
+   "render": "belt"
+  },
+  "lift": {
+   "name": "Goods lifts",
+   "line": "Every floor, one button",
+   "desc": "Wire-rope and hydraulic cage lifts, 250 kg to 5000 kg, for mezzanines and multi-floor plants.",
+   "render": "lift"
+  },
+  "rack": {
+   "name": "Racks & storage",
+   "line": "Store more in the space you have",
+   "desc": "FIFO flow racks, pallet and long-span racks, and structural mezzanine floors.",
+   "render": "fifo"
+  },
+  "work": {
+   "name": "Workstations & trolleys",
+   "line": "Bring the work to the hands",
+   "desc": "Aluminium-profile assembly tables, material handling trolleys, hydraulic tables and ladders.",
+   "render": "scissor"
+  }
+ },
+ "products": [
+  {
+   "slug": "belt-conveyors",
+   "family": "conveyor",
+   "name": "Belt Conveyors",
+   "short": "Flat, inclined and Z-type belts",
+   "blurb": "Flat or inclined belts on aluminium or MS frames for cartons, parts and packed goods between stations.",
+   "headline": "The simplest line on the floor, built to your length",
+   "specs": [
+    [
+     "Belt",
+     "PVC / PU, 2-ply"
+    ],
+    [
+     "Width",
+     "300 to 1200 mm"
+    ],
+    [
+     "Drive",
+     "Geared motor, VFD on request"
+    ],
+    [
+     "Frame",
+     "Aluminium profile or MS"
+    ]
+   ],
+   "uses": [
+    "Packing lines",
+    "Inclined transfer between floors",
+    "Inspection and sorting"
+   ],
+   "loader": "BELT",
+   "desc": [
+    "A CONVEYOR BELT is the carrying medium of a BELT CONVEYOR SYSTEM. A belt conveyor system is one of many types of conveyor systems. Belt conveyor systems are the most versatile and simplest material handling systems. Two or more pulleys drive an endless loop belt, smoothly and quickly moving a product from point A to point B.",
+    "Belts are fabric or rubber, and they are commonly used in both manufacturing and distribution facilities. Belt conveyors are also manufactured with curved, Inclined ( Z type) in industries. Our conveyors are custom designed and fabricated as per the needs of the application and can be customized for dimensions, conveying capacity. We are a pro at providing conceptual drawings for a better understanding of design to our client."
+   ],
+   "gallery": [
+    {
+     "file": "belt-conveyors-2.webp",
+     "cap": "PVC Belt Conveyor"
+    },
+    {
+     "file": "belt-conveyors-3.webp",
+     "cap": "Z Type Belt Conveyor"
+    },
+    {
+     "file": "belt-conveyors-4.webp",
+     "cap": "PU Belt Conveyor"
+    },
+    {
+     "file": "belt-conveyors-5.webp",
+     "cap": "Idler Belt Conveyor"
+    },
+    {
+     "file": "belt-conveyors-6.webp",
+     "cap": "Incline Food Grade Belt Conveyor"
+    },
+    {
+     "file": "belt-conveyors-7.webp",
+     "cap": "Rubber Belt Conveyor"
+    },
+    {
+     "file": "belt-conveyors-8.webp",
+     "cap": "Modular Belt Conveyor"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581412311.pdf"
+  },
+  {
+   "slug": "roller-conveyors",
+   "family": "conveyor",
+   "name": "Roller & Flexible Roller Conveyors",
+   "short": "Gravity, motorised and fold-away sections",
+   "blurb": "Gravity or powered rollers, plus expandable flexible sections that fold away when the line is idle.",
+   "headline": "Gravity does the moving",
+   "specs": [
+    [
+     "Rollers",
+     "MS, SS or PVC-sleeved"
+    ],
+    [
+     "Pitch",
+     "75 to 150 mm"
+    ],
+    [
+     "Type",
+     "Gravity or motorised"
+    ],
+    [
+     "Flexible",
+     "Extends up to 3x"
+    ]
+   ],
+   "uses": [
+    "Truck loading bays",
+    "Carton accumulation",
+    "Dispatch and receiving"
+   ],
+   "loader": "ROLLER",
+   "desc": [
+    "Roller conveyor is a series of ROLLERS supported in a frame over which objects are advanced manually, by gravity or by power. These are easy to install; low maintenance rollers are built to help workers load and unload truckloads efficiently. Our glide wheel conveyors are low-cost FLEXIBLE CONVEYORS are built through to help workers load and unload truckloads efficiently. These conveyors can be easily customized to any shape and take any number of curves to form a flexible conveying."
+   ],
+   "gallery": [
+    {
+     "file": "roller-conveyors-flexible-roller-conveyors-2.webp",
+     "cap": "90 Degree Roller Conveyor System"
+    },
+    {
+     "file": "roller-conveyors-flexible-roller-conveyors-3.webp",
+     "cap": "Motorized Roller Conveyor"
+    },
+    {
+     "file": "roller-conveyors-flexible-roller-conveyors-4.webp",
+     "cap": "Spirel Roller Conveyor"
+    },
+    {
+     "file": "roller-conveyors-flexible-roller-conveyors-5.webp",
+     "cap": "Flexible Skate Wheel Conveyor"
+    },
+    {
+     "file": "roller-conveyors-flexible-roller-conveyors-6.webp",
+     "cap": "Gravity Roller Conveyor"
+    },
+    {
+     "file": "roller-conveyors-flexible-roller-conveyors-7.webp",
+     "cap": "PU Roller Conveyor"
+    },
+    {
+     "file": "roller-conveyors-flexible-roller-conveyors-8.webp",
+     "cap": "Flexible Conveyor"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581426079.pdf"
+  },
+  {
+   "slug": "overhead-conveyors",
+   "family": "conveyor",
+   "name": "Over Head Conveyors",
+   "short": "Enclosed-track chain above the floor",
+   "blurb": "Enclosed-track chain conveyors that carry parts above the floor through paint, wash or assembly zones.",
+   "headline": "Use the space above the work",
+   "specs": [
+    [
+     "Track",
+     "I-beam or enclosed"
+    ],
+    [
+     "Load",
+     "Up to 150 kg / hanger"
+    ],
+    [
+     "Route",
+     "Curves, inclines, loops"
+    ],
+    [
+     "Use",
+     "Paint shops, assembly"
+    ]
+   ],
+   "uses": [
+    "Powder coating and paint shops",
+    "Washing and drying ovens",
+    "Part storage loops"
+   ],
+   "loader": "OVERHEAD",
+   "desc": [
+    "OVERHEAD CHAIN CONVEYOR. In accordance with the best quality norms, these conveyors are designed and developed using premium class materials and modern technology methods.",
+    "These Conveyors are widely demanded in various automobile industries for their smooth performance, easier operations, less maintenance, and longer serving life. They take advantage of the generally unused vertical space above the working area. Overhead conveyors can pass through the production areas that humans can't like through ovens and robot cells."
+   ],
+   "gallery": [
+    {
+     "file": "over-head-conveyors-2.webp",
+     "cap": "Automobile Overhead Conveyor"
+    },
+    {
+     "file": "over-head-conveyors-3.webp",
+     "cap": "Automatic Overhead Conveyor"
+    },
+    {
+     "file": "over-head-conveyors-4.webp",
+     "cap": "Manual Overhead Conveyor"
+    },
+    {
+     "file": "over-head-conveyors-5.webp",
+     "cap": "Drum Handling Overhead Conveyor"
+    },
+    {
+     "file": "over-head-conveyors-6.webp",
+     "cap": "Monorail Overhead Conveyor"
+    },
+    {
+     "file": "over-head-conveyors-7.webp",
+     "cap": "Industrial I Beam Overhead Conveyor"
+    },
+    {
+     "file": "over-head-conveyors-8.webp",
+     "cap": "Overhead Garment Dryer Conveyor"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581426723.pdf"
+  },
+  {
+   "slug": "towline-conveyors",
+   "family": "conveyor",
+   "name": "Tow Line Floor Conveyors",
+   "short": "In-floor or on-floor chain towing carts",
+   "blurb": "In-floor or on-floor chain that tows trolleys and carts along a fixed route at a steady, paced speed.",
+   "headline": "A paced line for things that will not fit a belt",
+   "specs": [
+    [
+     "Chain",
+     "In-floor or on-floor track"
+    ],
+    [
+     "Speed",
+     "1 to 6 m/min"
+    ],
+    [
+     "Carts",
+     "Standard or custom"
+    ],
+    [
+     "Use",
+     "Paced assembly"
+    ]
+   ],
+   "uses": [
+    "Paced final assembly",
+    "Engine and pump build lines",
+    "Kit delivery loops"
+   ],
+   "loader": "TOW LINE",
+   "desc": [
+    "Towline conveyors can be used in a wide variety of applications where it is advantageous to carry products on mobile carts. Some products are considered\" unconveyable\" due to their shape, configuration or size. A typical example would be large four-legged furniture items.",
+    "The Towline Conveyor system can be designed with on- floor or in-floor tracks. On-floor conveyors are attached to the floor surface without trenching. In this case, plant personnel must walk over the track, and forklifts cannot drive in the area of the conveyor. The drive unit may be situated in a “pit\" or mounted above the floor."
+   ],
+   "gallery": [
+    {
+     "file": "tow-line-floor-conveyors-2.webp",
+     "cap": "Heavy Duty Tow Line Conveyor"
+    },
+    {
+     "file": "tow-line-floor-conveyors-3.webp",
+     "cap": "In Floor Tow Line Conveyor"
+    },
+    {
+     "file": "tow-line-floor-conveyors-4.webp",
+     "cap": "On Floor Tow Line Conveyor"
+    },
+    {
+     "file": "tow-line-floor-conveyors-5.webp",
+     "cap": "90 Degree Tow Line Conveyor"
+    },
+    {
+     "file": "tow-line-floor-conveyors-6.webp",
+     "cap": "Tow Line Conveyor For Refrigerator"
+    },
+    {
+     "file": "tow-line-floor-conveyors-7.webp",
+     "cap": "Tow Line Conveyor With Pallet Truck"
+    },
+    {
+     "file": "tow-line-floor-conveyors-8.webp",
+     "cap": "Tow Line Conveyor For Heavy Material"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581427016.pdf"
+  },
+  {
+   "slug": "chain-slat-conveyors",
+   "family": "conveyor",
+   "name": "Chain & Slat Conveyors",
+   "short": "Steel slats for drums and heavy parts",
+   "blurb": "Steel slats on heavy chains for drums, pallets, hot or oily parts that a belt cannot carry.",
+   "headline": "For loads a belt cannot take",
+   "specs": [
+    [
+     "Slats",
+     "MS or SS"
+    ],
+    [
+     "Load",
+     "Up to 1000 kg / m"
+    ],
+    [
+     "Chain",
+     "Duplex roller chain"
+    ],
+    [
+     "Use",
+     "Drums, heavy parts"
+    ]
+   ],
+   "uses": [
+    "Drum filling lines",
+    "Hot forgings and castings",
+    "Pallet transfer"
+   ],
+   "loader": "SLAT",
+   "desc": [
+    "We are leading manufacturer of SLAT CONVEYOR are used in horizontal conditions and operating at relatively slow speeds. They are generally used to move items that are not typically conveyable on rollers or belts, due to an irregular shape or bottom condition. A chain Conveyor is a type of conveyor system for moving material through production lines. Chain conveyors utilize a powered continuous chain arrangement, carrying a series of single pendants are conveyed."
+   ],
+   "gallery": [
+    {
+     "file": "chain-slat-conveyors-2.webp",
+     "cap": "Tripple Chain Conveyor"
+    },
+    {
+     "file": "chain-slat-conveyors-3.webp",
+     "cap": "Heavy Duty Chain Conveyor"
+    },
+    {
+     "file": "chain-slat-conveyors-4.webp",
+     "cap": "Milk Can Chain Conveyor"
+    },
+    {
+     "file": "chain-slat-conveyors-5.webp",
+     "cap": "Crate Chain Conveyor Supply"
+    },
+    {
+     "file": "chain-slat-conveyors-6.webp",
+     "cap": "Drag Chin Conveyor"
+    },
+    {
+     "file": "chain-slat-conveyors-7.webp",
+     "cap": "Electric Operated Chain Conveyor"
+    },
+    {
+     "file": "chain-slat-conveyors-8.webp",
+     "cap": "Assembly Line Slat Conveyor"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581427411.pdf"
+  },
+  {
+   "slug": "truck-loading-conveyors",
+   "family": "conveyor",
+   "name": "Truck Loading & Unloading Conveyors",
+   "short": "Telescopic and inclined boom conveyors",
+   "blurb": "Telescopic or inclined boom conveyors that reach into the truck body and cut loading time and manual lifting.",
+   "headline": "Load the truck, not the backs of your crew",
+   "specs": [
+    [
+     "Reach",
+     "Up to 6 m into truck"
+    ],
+    [
+     "Lift",
+     "Hydraulic incline"
+    ],
+    [
+     "Belt",
+     "Rough-top PVC"
+    ],
+    [
+     "Mobility",
+     "Castor-mounted"
+    ]
+   ],
+   "uses": [
+    "Bag and carton dispatch",
+    "Container stuffing",
+    "Warehouse receiving"
+   ],
+   "loader": "LOADING",
+   "desc": [
+    "We offer truck loading conveyor, loading conveyor, Dockless Truck Loading Conveyor, Stainless steel Loading Conveyor, Rubber Loading Conveyor system and many more. With the support of rich industrial experience we are confident to provide our clients with customized, quality products. Making proper utilization of extensive sourcing network we are capable to offer a premium range of products conforming to the international quality standards."
+   ],
+   "gallery": [
+    {
+     "file": "truck-loading-unloading-conveyors-2.webp",
+     "cap": "Truck Loading Conveyor"
+    },
+    {
+     "file": "truck-loading-unloading-conveyors-3.webp",
+     "cap": "Box Loading Conveyor"
+    },
+    {
+     "file": "truck-loading-unloading-conveyors-4.webp",
+     "cap": "Heavy Duty Truck Loading Conveyor"
+    },
+    {
+     "file": "truck-loading-unloading-conveyors-5.webp",
+     "cap": "Bag Stasker Conveyor"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581479510.pdf"
+  },
+  {
+   "slug": "ball-tables",
+   "family": "conveyor",
+   "name": "Ball Conveyors & Tables",
+   "short": "Ball-transfer tops for turning loads",
+   "blurb": "Ball-transfer tops let an operator turn and align heavy boxes or sheets in any direction with one hand.",
+   "headline": "Turn a heavy load with one hand",
+   "specs": [
+    [
+     "Balls",
+     "SS or MS, 25 mm"
+    ],
+    [
+     "Load",
+     "Up to 500 kg"
+    ],
+    [
+     "Top",
+     "Flat or curved"
+    ],
+    [
+     "Use",
+     "Turning stations"
+    ]
+   ],
+   "uses": [
+    "Sheet metal handling",
+    "Turning stations on lines",
+    "Packing tables"
+   ],
+   "loader": "BALL TABLE",
+   "desc": [
+    "We are the prominent manufactures of BALL CONVEYOR & TABLEs in India. The Ball transfer conveyor is used when a product needs to be manually rotated or correctly positioned, such as a workstation or other operation that requires quick, easy handling of the product. Ball transfer table is also used when two or more conveyor lines coverage and packages must be transferred from line to others."
+   ],
+   "gallery": [
+    {
+     "file": "ball-conveyors-tables-2.webp",
+     "cap": "Ball Transfer Table"
+    },
+    {
+     "file": "ball-conveyors-tables-3.webp",
+     "cap": "Ball Conveyor"
+    },
+    {
+     "file": "ball-conveyors-tables-4.webp",
+     "cap": "Curve Type Ball Conveyors"
+    },
+    {
+     "file": "ball-conveyors-tables-5.webp",
+     "cap": "Adjustable Ball Conveyors"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581480064.pdf"
+  },
+  {
+   "slug": "palletize-conveyors",
+   "family": "conveyor",
+   "name": "Palletize Conveyors",
+   "short": "Heavy roller and chain pallet handling",
+   "blurb": "Heavy roller and chain sections that move loaded pallets into stacking, wrapping and dispatch areas.",
+   "headline": "Pallets in, pallets out, no forklift queue",
+   "specs": [
+    [
+     "Load",
+     "Up to 2000 kg / pallet"
+    ],
+    [
+     "Rollers",
+     "60 to 89 mm dia"
+    ],
+    [
+     "Transfer",
+     "Chain or 90° turntable"
+    ],
+    [
+     "Control",
+     "PLC, sensors"
+    ]
+   ],
+   "uses": [
+    "Palletiser infeed and outfeed",
+    "Stretch-wrap stations",
+    "Dispatch buffers"
+   ],
+   "loader": "PALLET",
+   "desc": [
+    "PALLET CONVEYORS transfer discrete products on carriers referred to as pallets typically transported by belt, roller chain, flat-top chain, or for extremely hight loads, powered rollers. In many cases, CONVEYOR PALLETS are tooled with custom fixtures to locate and secure the product on Palatize Conveyor System."
+   ],
+   "gallery": [
+    {
+     "file": "pallatize-conveyors-2.webp",
+     "cap": "Twin Track Pallet Conveyors"
+    },
+    {
+     "file": "pallatize-conveyors-3.webp",
+     "cap": "SLAT Type Pallet Conveyors"
+    },
+    {
+     "file": "pallatize-conveyors-4.webp",
+     "cap": "Belt Type Pallet Conveyor"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581480321.pdf"
+  },
+  {
+   "slug": "assembly-line-conveyors",
+   "family": "conveyor",
+   "name": "Assembly Line Conveyors",
+   "short": "Complete lines around your takt time",
+   "blurb": "Complete assembly lines with belt, workstations, lighting, tool rails and bins, built around your takt time.",
+   "headline": "The line that paces your shift",
+   "specs": [
+    [
+     "Stations",
+     "Any number, both sides"
+    ],
+    [
+     "Frame",
+     "Aluminium profile"
+    ],
+    [
+     "Extras",
+     "Lights, air, tool rails"
+    ],
+    [
+     "Use",
+     "Electronics, appliances"
+    ]
+   ],
+   "uses": [
+    "Electronics and appliance assembly",
+    "Pharma secondary packing",
+    "Kitting and testing"
+   ],
+   "loader": "ASSEMBLY",
+   "desc": [
+    "To meet the diversified requirements of our prestigious clients, we are engaged in offering Assembly Line Conveyors. These line conveyors are developed utilizing quality materials, approved components, and by applying latest technology by expert professionals at our production unit. Our professionals manufactured the line conveyors using optimum grade materials along with adhering to industry standards.",
+    "In addition, our professionals opt for strict quality inspection. Besides this, clients can get the line conveyors from us at cost effective rates. We have the flexibility to design a custom system to provide precision control over your assembly process. We specialize in engineering material handling systems to solve your unique challenges – we do not provide just equipment, hardware, and control, but design an integrated system to meet your requirements"
+   ],
+   "gallery": [
+    {
+     "file": "assembly-line-conveyors-2.webp",
+     "cap": "Assembly Line For LED Lights"
+    },
+    {
+     "file": "assembly-line-conveyors-3.webp",
+     "cap": "Assembly Line For Street Light"
+    },
+    {
+     "file": "assembly-line-conveyors-4.webp",
+     "cap": "Assembly Line For Light"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581486806.pdf"
+  },
+  {
+   "slug": "workstations",
+   "family": "work",
+   "name": "Industrial Work Station & Assembly Tables",
+   "short": "Ergonomic aluminium-profile tables",
+   "blurb": "Ergonomic aluminium-profile tables with shelves, bins, lighting and ESD tops for assembly and testing.",
+   "headline": "A bench built around the job",
+   "specs": [
+    [
+     "Frame",
+     "40x40 aluminium profile"
+    ],
+    [
+     "Top",
+     "ESD, HPL or SS"
+    ],
+    [
+     "Height",
+     "Fixed or adjustable"
+    ],
+    [
+     "Add-ons",
+     "Bins, lights, drawers"
+    ]
+   ],
+   "uses": [
+    "Manual assembly cells",
+    "Quality and test benches",
+    "Repair stations"
+   ],
+   "loader": "WORKSTATION",
+   "desc": [
+    "We are the company, which is occupied in manufacturing and supplying of wide range scope of INDUSTRIAL WORKSTATION SYSTEM. These Morden workstations are manufacturing by our experts utilizing premium quality crude material and development innovation. Our offered Workstations are broadly used to include lights, footrests, keyboard trays; storage bins, cabinets, and drawers; and electrical outlets and strips.",
+    "Back racks are used to hang tools or supplies while tack boards are suitable for hanging documentation and personal effects. Tilting and adjustable work surfaces can be angled, raised, and lowered. Industrial workbenches and industrial workstations with built-in casters or wheels can be moved between locations. For products that need to support heavier loads, special plates called stringers are used for added stability. These workstations are profoundly refreshing among the customers for their substantial burden conveying limit and consumption resistance."
+   ],
+   "gallery": [
+    {
+     "file": "industrial-work-station-assembly-tables-2.webp",
+     "cap": "(J-01) L Type Assembly Table"
+    },
+    {
+     "file": "industrial-work-station-assembly-tables-3.webp",
+     "cap": "(J-02) Assembly Table For Electric Meter"
+    },
+    {
+     "file": "industrial-work-station-assembly-tables-4.webp",
+     "cap": "(J-03) Assembly Table For Pumps"
+    },
+    {
+     "file": "industrial-work-station-assembly-tables-5.webp",
+     "cap": "(J-04) Spring Balancer Work Station"
+    },
+    {
+     "file": "industrial-work-station-assembly-tables-6.webp",
+     "cap": "(J-05) Assembly Table For Hydraulic Pumps"
+    },
+    {
+     "file": "industrial-work-station-assembly-tables-7.webp",
+     "cap": "(J-06) Assembly Table For Valve Assembly"
+    },
+    {
+     "file": "industrial-work-station-assembly-tables-8.webp",
+     "cap": "(J-07) Adjustable Work Station"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581487351.pdf"
+  },
+  {
+   "slug": "wire-rope-lifts",
+   "family": "lift",
+   "name": "Wire Rope Goods Lifts",
+   "short": "Caged lifts on wire rope",
+   "blurb": "Cage-type goods lifts on wire rope with enclosure, gates and interlocks for mezzanines and multi-floor plants.",
+   "headline": "Every floor, one button",
+   "specs": [
+    [
+     "Capacity",
+     "250 kg to 3000 kg"
+    ],
+    [
+     "Travel",
+     "Up to 4 floors"
+    ],
+    [
+     "Cage",
+     "MS, mesh enclosure"
+    ],
+    [
+     "Safety",
+     "Gate interlocks, limit switches"
+    ]
+   ],
+   "uses": [
+    "Multi-storey factories",
+    "Mezzanine access",
+    "Warehouse floors"
+   ],
+   "loader": "GOODS LIFT",
+   "desc": [
+    "We have gained a great level of expertise in the field of manufacturing and selling Wire rope Lifting Equipment. With the help of our excellent staff, we can manufacture finest quality of Lifting Equipment. Goods Lift are guide in Steel guide member (T section) with hoisting and lowering operations performed by our electric rope hoist. Operation is through interlocked push buttons.",
+    "Limit switches provided for safety. These are basically used for Bulk Material Handling Operations and Intensive Multi-shift Operations. They are known for their durability, pollution free functioning, capacity of bearing heavy loads, safe operations and resistance to rust, scratches or wear. We provide a variety of cage lift in various size and as per our client requirement with or without collapsible gate."
+   ],
+   "gallery": [
+    {
+     "file": "wire-rope-goods-lifts-2.webp",
+     "cap": "Heavy Duty Goods Lift"
+    },
+    {
+     "file": "wire-rope-goods-lifts-3.webp",
+     "cap": "Hoist Type Goods Lift"
+    },
+    {
+     "file": "wire-rope-goods-lifts-4.webp",
+     "cap": "Collapsible Gate Goods Lift"
+    },
+    {
+     "file": "wire-rope-goods-lifts-5.webp",
+     "cap": "Cage Type Goods Lift"
+    },
+    {
+     "file": "wire-rope-goods-lifts-6.webp",
+     "cap": "500KG Capacity Goods Lift"
+    },
+    {
+     "file": "wire-rope-goods-lifts-7.webp",
+     "cap": "Industrial Goods Lift"
+    },
+    {
+     "file": "wire-rope-goods-lifts-8.webp",
+     "cap": "Goods Lift With Trolley"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581489025.pdf"
+  },
+  {
+   "slug": "hydraulic-lifts",
+   "family": "lift",
+   "name": "Hydraulic Goods Lifts",
+   "short": "Cylinder lifts with no machine room",
+   "blurb": "Hydraulic cylinder lifts for low-rise moves: smooth, quiet, and simple to maintain with no machine room.",
+   "headline": "Smooth, quiet, and no machine room",
+   "specs": [
+    [
+     "Capacity",
+     "500 kg to 5000 kg"
+    ],
+    [
+     "Travel",
+     "Up to 12 m"
+    ],
+    [
+     "Power",
+     "Hydraulic pack"
+    ],
+    [
+     "Use",
+     "Warehouses, mezzanines"
+    ]
+   ],
+   "uses": [
+    "Low-rise warehouses",
+    "Heavy pallet moves",
+    "Retail back-of-house"
+   ],
+   "loader": "HYDRAULIC",
+   "desc": [
+    "We are one of the prominent manufacturers and suppliers of a wide range of Hydraulic Goods Lifts. Manufactured using high-grade raw material, these lifts are safe and easy to use. The lifts offered by us are used to lift heavy and light material. Owing to their ability to withstand load, optimum performance and negligible maintenance, these lifts are widely demanded by the clients. Clients can avail these lifts in various specifications to meet the variegated requirements of our clients."
+   ],
+   "gallery": [
+    {
+     "file": "hydraulic-goods-lifts-2.webp",
+     "cap": "(L-02) Hydraulic Scissor Lift"
+    },
+    {
+     "file": "hydraulic-goods-lifts-3.webp",
+     "cap": "(L-05) Scissor Lift With Wheel"
+    },
+    {
+     "file": "hydraulic-goods-lifts-4.webp",
+     "cap": "(L-01) Car Elevator Goods Lift"
+    },
+    {
+     "file": "hydraulic-goods-lifts-5.webp",
+     "cap": "(L-03) Double Cylinder Goods Lift"
+    },
+    {
+     "file": "hydraulic-goods-lifts-6.webp",
+     "cap": "(L-08) Heavy Duty Lock Leveler"
+    },
+    {
+     "file": "hydraulic-goods-lifts-7.webp",
+     "cap": "(L-09) Single Cylinder Scissor Table"
+    },
+    {
+     "file": "hydraulic-goods-lifts-8.webp",
+     "cap": "(L-10) Cage Type Goods Lift"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581489367.pdf"
+  },
+  {
+   "slug": "fifo-racks",
+   "family": "rack",
+   "name": "FIFO Racks",
+   "short": "Gravity flow racks on roller tracks",
+   "blurb": "Gravity flow racks on roller tracks: load at the back, pick at the front, first-in first-out every time.",
+   "headline": "First in, first out, every time",
+   "specs": [
+    [
+     "Tracks",
+     "Roller or wheel"
+    ],
+    [
+     "Levels",
+     "2 to 5"
+    ],
+    [
+     "Bin",
+     "Carton or crate"
+    ],
+    [
+     "Use",
+     "Line-side feeding"
+    ]
+   ],
+   "uses": [
+    "Line-side part supply",
+    "Pharma batch control",
+    "Kanban supermarkets"
+   ],
+   "loader": "FIFO",
+   "desc": [
+    "First-in-First-out (FIFO) Racks are very popular in the manufacturing and supply industry. These racks are popularly used in food storage houses, high volume storage units, distribution centres, mostly used in Automobile sectors and warehouses. We offer FIFO Racks system customized to suit the requirement of any business. The flexibility in design and commitment to quality makes FIFO Racks done by us if the best in FIFO racking solution.",
+    "The items are usually stored in bins in FIFO racks and the bins are arranged one after the other. Once the first bin is empty it is usually removed and is replaced by the filled bin next to it. This is popular for bulk storage and is best where the stock movement is high. FIFO system is the best choice for manufacturing and assembling units where there needs to be continuous feed of raw materials and unfinished products. We manufacture of in various designed such as FIFO RACKS, FIFO TROLLEYS AND FIFO TEBLES. It will be customised as per client's requirement."
+   ],
+   "gallery": [
+    {
+     "file": "fifo-racks-2.webp",
+     "cap": "(M-01) Fifo Rack"
+    },
+    {
+     "file": "fifo-racks-3.webp",
+     "cap": "(M-02) Small Bin Fifo Rack"
+    },
+    {
+     "file": "fifo-racks-4.webp",
+     "cap": "(M-03) Large Bin Fifo Rack"
+    },
+    {
+     "file": "fifo-racks-5.webp",
+     "cap": "(M-05) 10 Meter Long Fifo Rack"
+    },
+    {
+     "file": "fifo-racks-6.webp",
+     "cap": "(M-04) Sliding Pipe Fifo Rack"
+    },
+    {
+     "file": "fifo-racks-7.webp",
+     "cap": "(M-06) 6 Meter Long Fifo Rack"
+    },
+    {
+     "file": "fifo-racks-8.webp",
+     "cap": "(M-07) 3 Meter Long Fifo Rack"
+    }
+   ],
+   "pdf": ""
+  },
+  {
+   "slug": "trolleys",
+   "family": "work",
+   "name": "Material Handling Trolleys",
+   "short": "Platform, cage, shelf and custom trolleys",
+   "blurb": "Platform, shelf, cage and custom trolleys on castors for moving parts, bins and WIP between stations.",
+   "headline": "The right trolley for the part",
+   "specs": [
+    [
+     "Load",
+     "100 to 1000 kg"
+    ],
+    [
+     "Castors",
+     "PU, nylon or SS"
+    ],
+    [
+     "Types",
+     "Platform, cage, shelf"
+    ],
+    [
+     "Finish",
+     "Powder-coated or SS"
+    ]
+   ],
+   "uses": [
+    "WIP movement",
+    "Tool and die transport",
+    "Clean-room supply"
+   ],
+   "loader": "TROLLEY",
+   "desc": [
+    "Leading manufacturer of MATERIAL HANDLING TROLLEYS. We give our best customized solution to our client. Trolley is manufacturing in different material like SS, MS PIPE JOINTS in different colours, shape and capacity as per client's requirement.",
+    "Multiple type of wheels we are using in trolleys for safety or low maintenance purpose PU wheel, Rubber wheel. Speciality in Light duty Trolley, Heavy duty trolley, Generator et trolley. 1-year warranty in each and every trolley we are given. We have bulk in stock Platform Trolley, Single- Double Gas cylinder Trolley, Drum Trolley Cage Trolley and many more."
+   ],
+   "gallery": [],
+   "pdf": "userfiles/product/document/1581495274.pdf"
+  },
+  {
+   "slug": "hydraulic-trolleys",
+   "family": "work",
+   "name": "Hydraulic Trolleys & Tables",
+   "short": "Scissor tables and pallet trucks",
+   "blurb": "Scissor lift tables and hydraulic pallet trucks that bring loads to working height and move them safely.",
+   "headline": "Bring the load to the hands",
+   "specs": [
+    [
+     "Capacity",
+     "150 to 2500 kg"
+    ],
+    [
+     "Lift",
+     "Foot pump or electric"
+    ],
+    [
+     "Platform",
+     "Standard or custom"
+    ],
+    [
+     "Use",
+     "Die change, loading"
+    ]
+   ],
+   "uses": [
+    "Die and mould changes",
+    "Ergonomic loading",
+    "Pallet moves"
+   ],
+   "loader": "SCISSOR",
+   "desc": [
+    "We are giving best customized solution HYDRAULIC TROLLEYS AND TABLES. Different material, capacity, colour, shape we are giving trolleys as well as tables. Hydraulic Stacker, Scissor tables, Hydraulic lift table etc."
+   ],
+   "gallery": [
+    {
+     "file": "hydraulic-trolleys-tables-2.webp",
+     "cap": "Hand Pallet Truck"
+    },
+    {
+     "file": "hydraulic-trolleys-tables-3.webp",
+     "cap": "SS Hand Pallet Truck"
+    },
+    {
+     "file": "hydraulic-trolleys-tables-4.webp",
+     "cap": "Hydraulic Scissor Table With Roller Top"
+    },
+    {
+     "file": "hydraulic-trolleys-tables-5.webp",
+     "cap": "Manual Stacker"
+    },
+    {
+     "file": "hydraulic-trolleys-tables-6.webp",
+     "cap": "Mini Hand Pallet Truck"
+    },
+    {
+     "file": "hydraulic-trolleys-tables-7.webp",
+     "cap": "Hydraulic Drum Lifter & Tilter"
+    },
+    {
+     "file": "hydraulic-trolleys-tables-8.webp",
+     "cap": "Hydraulic Drum Lifter"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581496191.pdf"
+  },
+  {
+   "slug": "industrial-racks",
+   "family": "rack",
+   "name": "Industrial Racks",
+   "short": "Pallet, long-span and cantilever racks",
+   "blurb": "Heavy-duty pallet, long-span and slotted-angle racks sized to your pallet, load and building height.",
+   "headline": "Sized to the pallet, the load and the roof",
+   "specs": [
+    [
+     "Types",
+     "Pallet, long-span, cantilever"
+    ],
+    [
+     "Load",
+     "Up to 3000 kg / level"
+    ],
+    [
+     "Height",
+     "Up to 10 m"
+    ],
+    [
+     "Finish",
+     "Powder-coated"
+    ]
+   ],
+   "uses": [
+    "Raw material stores",
+    "Finished goods warehouses",
+    "Long pipe and bar storage"
+   ],
+   "loader": "RACKS",
+   "desc": [
+    "We are driven by a highly experienced team of industrial racking solutions experts who work in tandem with our designers, engineers and project managers. The design, dimensions and length, width and height of the racks are determined based on the type of goods stored, its weight, goods movement methods used, handling equipment, storage space, frequency of goods handled, etc."
+   ],
+   "gallery": [
+    {
+     "file": "industrial-racks-2.webp",
+     "cap": "Cantilever Rack"
+    },
+    {
+     "file": "industrial-racks-3.webp",
+     "cap": "Heavy Duty Rack"
+    },
+    {
+     "file": "industrial-racks-4.webp",
+     "cap": "Palletized Rack"
+    },
+    {
+     "file": "industrial-racks-5.webp",
+     "cap": "Glass Rack"
+    },
+    {
+     "file": "industrial-racks-6.webp",
+     "cap": "Heavy Duty Fifo Rack"
+    },
+    {
+     "file": "industrial-racks-7.webp",
+     "cap": "Shelving Rack"
+    },
+    {
+     "file": "industrial-racks-8.webp",
+     "cap": "Drum Storage Rack"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581496606.pdf"
+  },
+  {
+   "slug": "mezzanine-floors",
+   "family": "rack",
+   "name": "Mezzanine Floors",
+   "short": "Structural steel second floors",
+   "blurb": "Structural steel floors that add a second level for storage or offices without touching the building.",
+   "headline": "A second floor without a second building",
+   "specs": [
+    [
+     "Deck",
+     "Chequered plate, panel"
+    ],
+    [
+     "Load",
+     "250 to 1000 kg / m²"
+    ],
+    [
+     "Access",
+     "Stairs, goods lift"
+    ],
+    [
+     "Structure",
+     "Bolted, relocatable"
+    ]
+   ],
+   "uses": [
+    "Extra storage without new build",
+    "Offices above the shop floor",
+    "Rack-supported platforms"
+   ],
+   "loader": "MEZZANINE",
+   "desc": [
+    "Mezzanine floors are raised platforms that are constructed and supported by steel columns and are completely independent of the infrastructure of the building. Mezzanine floors help in adding floor space to empty air space. This helps to save costs on additional premises but helps in putting to best use the cubic volume of the existing space in the building.",
+    "Mezzanine floors are the inexpensive solution to help expand the floor area of the premises vertically. mezzanine project requires a dedicated team of experienced designers, project managers and installers. We created to mezzanine project to the next level. It's a fully tried and tested process developed by us. Our expert team have stringent checks at each stage to ensure we're delivering your mezzanine project to the highest and safest standards."
+   ],
+   "gallery": [
+    {
+     "file": "mezzanine-floors-2.webp",
+     "cap": "(R-01)Mezzanine Floor Type -1"
+    },
+    {
+     "file": "mezzanine-floors-3.webp",
+     "cap": "(R-02) Mezzanine Floor Type - 2"
+    },
+    {
+     "file": "mezzanine-floors-4.webp",
+     "cap": "(R-03) Mezzanine Floor Type - 3"
+    },
+    {
+     "file": "mezzanine-floors-5.webp",
+     "cap": "(R-04) Mezzanine Floor Type -4"
+    },
+    {
+     "file": "mezzanine-floors-6.webp",
+     "cap": "(R-05) Mezzanine Floor Type - 5"
+    },
+    {
+     "file": "mezzanine-floors-7.webp",
+     "cap": "(R-06) Mezzanine Floor Type - 6"
+    },
+    {
+     "file": "mezzanine-floors-8.webp",
+     "cap": "(R-07) Mezzanine Floor Type - 7"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581497027.pdf"
+  },
+  {
+   "slug": "ladders",
+   "family": "work",
+   "name": "Aluminium Ladders & Scaffoldings",
+   "short": "Ladders, platforms and mobile towers",
+   "blurb": "Light, rigid aluminium ladders, platforms and mobile scaffold towers for safe work at height.",
+   "headline": "Safe work at height, every day",
+   "specs": [
+    [
+     "Material",
+     "Aluminium alloy"
+    ],
+    [
+     "Types",
+     "Step, extension, tower"
+    ],
+    [
+     "Height",
+     "Up to 12 m"
+    ],
+    [
+     "Safety",
+     "Rated, non-slip treads"
+    ]
+   ],
+   "uses": [
+    "Maintenance at height",
+    "Rack picking",
+    "Site installation"
+   ],
+   "loader": "LADDERS",
+   "desc": [
+    "We have been a rising and omnipotent firm engrossed in the manufacturer of a durable and flawless assortment of ladders. Our offered merchandise composes of Aluminium Ladders , FRP Ladder and SCAFFOLDING. All these products are made out making use of an efficient gamut of stainless-steel material which holds in conformity to the needs and demands of our customers. Also, we have been offering these products to our customers at a very genuine and economical market price as may go in full adherence to the needs and desires of our customers.",
+    "Regardless of the large demands which we handle from across the nation we have been able to offer these products at a very earnest of delivery rate. Scaffolding, also called scaffold or staging, is a temporary structure used to support a work crew and materials to aid in the construction, maintenance and repair of buildings, bridges and all other manmade structures. Scaffolding is also used in adapted forms for formwork and shoring, grandstand seating, concert stages, access/viewing towers, exhibition stands, ski ramps, half pipes and art projects."
+   ],
+   "gallery": [
+    {
+     "file": "aluminium-ladders-scaffoldings-2.webp",
+     "cap": "(S-01) Aluminium Self Supported Folding Ladder"
+    },
+    {
+     "file": "aluminium-ladders-scaffoldings-3.webp",
+     "cap": "(S-02) Aluminium Self Supported Extension Ladder"
+    },
+    {
+     "file": "aluminium-ladders-scaffoldings-4.webp",
+     "cap": "(S-03) Aluminium Single Ladder"
+    },
+    {
+     "file": "aluminium-ladders-scaffoldings-5.webp",
+     "cap": "(S-04) Aluminium Wall Supported Extension Ladder"
+    },
+    {
+     "file": "aluminium-ladders-scaffoldings-6.webp",
+     "cap": "(S-05) Aluminium Square Tower Ladder Ms Wheel"
+    }
+   ],
+   "pdf": "userfiles/product/document/1581497369.pdf"
+  }
+ ]
+}

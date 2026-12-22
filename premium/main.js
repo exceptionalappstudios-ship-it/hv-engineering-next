@@ -89,7 +89,7 @@
   let last = null;
   function openPanel() { last = document.activeElement; panel.classList.add('open'); lenis && lenis.stop(); document.body.style.overflow = 'hidden'; if (ok && !reduce) gsap.fromTo(box, { x: '100%' }, { x: 0, duration: 0.7, ease: 'power4.out' }); else box.style.transform = 'none'; $('#p-name').focus(); }
   function closePanel() { const done = () => { panel.classList.remove('open'); lenis && lenis.start(); document.body.style.overflow = ''; last && last.focus(); }; if (ok && !reduce) gsap.to(box, { x: '100%', duration: 0.5, ease: 'power3.in', onComplete: done }); else done(); }
-  $$('.open-panel').forEach((b) => b.addEventListener('click', openPanel));
+  $$('.open-panel').forEach((b) => b.addEventListener('click', () => { openPanel(); const sel = $('#p-product'); if (sel && b.dataset.product) sel.value = b.dataset.product; }));
   $('#panel .close').addEventListener('click', closePanel);
   $('#panel .bg').addEventListener('click', closePanel);
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && panel.classList.contains('open')) closePanel(); });
@@ -125,6 +125,32 @@
   });
   const fin = $('#f-resume');
   if (fin) fin.addEventListener('change', () => { $('#a-file').textContent = fin.files[0] ? fin.files[0].name : 'Upload your resume (PDF or DOC)'; });
+
+  /* mega menu */
+  const nav = $('.nav'), megaLink = $('.menu a.has-mega'), mega = $('#mega');
+  if (megaLink && mega) {
+    let t = null, open = false;
+    const show = () => { clearTimeout(t); nav.classList.add('mega-open'); megaLink.setAttribute('aria-expanded', 'true'); open = true; };
+    const hide = () => { t = setTimeout(() => { nav.classList.remove('mega-open'); megaLink.setAttribute('aria-expanded', 'false'); open = false; }, 160); };
+    const hover = matchMedia('(hover:hover)').matches;
+    if (hover) { [megaLink, mega].forEach((el) => { el.addEventListener('mouseenter', show); el.addEventListener('mouseleave', hide); }); }
+    megaLink.addEventListener('click', (e) => { if (!hover || e.detail === 0) { e.preventDefault(); open ? (clearTimeout(t), nav.classList.remove('mega-open'), open = false) : show(); } });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape' && open) { clearTimeout(t); nav.classList.remove('mega-open'); open = false; megaLink.focus(); } });
+    document.addEventListener('click', (e) => { if (open && !nav.contains(e.target)) { clearTimeout(t); nav.classList.remove('mega-open'); open = false; } });
+    const tabs = $$('.mtab'), panes = $$('.mpane');
+    const pick = (k) => { tabs.forEach((x) => { const on = x.dataset.fam === k; x.classList.toggle('active', on); x.setAttribute('aria-selected', on); }); panes.forEach((x) => x.classList.toggle('active', x.dataset.fam === k)); if (ok && !reduce) gsap.from('.mpane.active .mitem', { opacity: 0, x: -10, duration: .4, stagger: .03, ease: 'power3.out', clearProps: 'all' }); };
+    tabs.forEach((x) => { x.addEventListener('mouseenter', () => pick(x.dataset.fam)); x.addEventListener('click', () => pick(x.dataset.fam)); x.addEventListener('focus', () => pick(x.dataset.fam)); });
+  }
+
+  /* lightbox for variant galleries */
+  const light = $('#light');
+  if (light) {
+    const img = light.querySelector('img'), cap = light.querySelector('figcaption');
+    const close = () => { light.classList.remove('open'); lenis && lenis.start(); document.body.style.overflow = ''; };
+    $$('[data-light]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); img.src = a.getAttribute('href'); img.alt = a.dataset.cap || ''; cap.textContent = a.dataset.cap || ''; light.classList.add('open'); lenis && lenis.stop(); document.body.style.overflow = 'hidden'; if (ok && !reduce) gsap.from(light.querySelector('figure'), { scale: .94, opacity: 0, duration: .5, ease: 'power3.out' }); }));
+    light.querySelector('.bg').addEventListener('click', close); light.querySelector('.close').addEventListener('click', close);
+    addEventListener('keydown', (e) => { if (e.key === 'Escape' && light.classList.contains('open')) close(); });
+  }
 
   $('#year').textContent = new Date().getFullYear();
 })();
