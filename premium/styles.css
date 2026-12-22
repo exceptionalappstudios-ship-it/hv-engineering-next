@@ -361,8 +361,3 @@ footer{padding:70px 0 30px;border-top:1px solid var(--line)}
 .tcard h3{margin:8px 0 10px}.tcard p{color:var(--muted);font-size:14px}
 @media (max-width:900px){.vm,.team-grid{grid-template-columns:1fr}.desk .wrap{grid-template-columns:1fr;gap:36px}}
 @media (max-width:560px){.tcard{grid-template-columns:1fr}.tpic{max-width:220px}.facts div{grid-template-columns:1fr;gap:6px}}
-
-/* studio renders (black background) are shown smaller, fully inside the frame */
-.fly .scene.studio{background:#000}
-.fly .scene.studio img{object-fit:contain;padding:6vh 8vw 14vh}
-@media (max-width:700px){.fly .scene.studio img{padding:4vh 4vw 6vh}}

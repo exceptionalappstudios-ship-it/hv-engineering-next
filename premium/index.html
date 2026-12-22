@@ -8,7 +8,7 @@
 <link rel="icon" href="img/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=e56b184d">
+<link rel="stylesheet" href="styles.css?v=19b2a7f5">
 </head>
 <body>
 <div id="loader" aria-hidden="true"><div><div class="word"><span>H</span><span>V</span><span>&nbsp;</span><span>E</span><span>N</span><span>G</span><span>I</span><span>N</span><span>E</span><span>E</span><span>R</span><span>I</span><span>N</span><span>G</span></div><div class="rule"><i></i></div></div></div>
@@ -45,12 +45,12 @@
 
 <!-- FLY-THROUGH SEQUENCE -->
 <section class="fly" id="range" aria-label="Product range">
-  <div class="scene studio"><img src="img/render/belt.webp" alt="Belt conveyor render"></div>
-  <div class="scene studio"><img src="img/render/roller.webp" alt="Roller conveyor render"></div>
-  <div class="scene studio"><img src="img/render/lift.webp" alt="Caged goods lift render"></div>
-  <div class="scene studio"><img src="img/render/fifo.webp" alt="FIFO flow rack render"></div>
+  <div class="scene"><img src="img/render/belt.webp" alt="Belt conveyor render"></div>
+  <div class="scene"><img src="img/render/roller.webp" alt="Roller conveyor render"></div>
+  <div class="scene"><img src="img/render/lift.webp" alt="Caged goods lift render"></div>
+  <div class="scene"><img src="img/render/fifo.webp" alt="FIFO flow rack render"></div>
   <div class="scene"><img src="img/render/mezzanine.webp" alt="Steel mezzanine floor render"></div>
-  <div class="scene studio"><img src="img/render/scissor.webp" alt="Hydraulic scissor lift table render"></div>
+  <div class="scene"><img src="img/render/scissor.webp" alt="Hydraulic scissor lift table render"></div>
 
   <div class="cap"><div class="wrap"><div><p class="no">01 · Belt conveyors</p><h2>The line that paces your shift</h2><p>PVC or PU belt on aluminium or MS frames, flat or inclined, with VFD speed control on request.</p><a class="vlink" href="products/belt-conveyors.html">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="specs"><div><b>1200<small>mm</small></b><span>Max belt width</span></div><div><b>18<small>m/min</small></b><span>Belt speed</span></div></div></div></div>
   <div class="cap"><div class="wrap"><div><p class="no">02 · Roller conveyors</p><h2>Gravity does the moving</h2><p>Steel, SS or PVC-sleeved rollers on a powder-coated frame, gravity or motorised, with flexible fold-away sections.</p><a class="vlink" href="products/roller-conveyors.html">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="specs"><div><b>75<small>mm</small></b><span>Roller pitch from</span></div><div><b>500<small>kg/m</small></b><span>Load rating</span></div></div></div></div>
@@ -231,7 +231,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-<script src="main.js?v=e56b184d"></script>
+<script src="main.js?v=19b2a7f5"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
