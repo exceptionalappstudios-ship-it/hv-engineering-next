@@ -47,14 +47,22 @@
   const fly = $('.fly'), scenes = $$('.fly .scene'), caps = $$('.fly .cap'), cur = $('.fly .counter .cur'), bar = $('.fly .counter .bar i');
   if (!fly) { /* no sequence on this page */ } else if (ok && !reduce) {
     const n = scenes.length, step = 1, hold = 0.55;
-    const tl = gsap.timeline({ scrollTrigger: { trigger: fly, start: 'top top', end: () => '+=' + (n * 100) + '%', pin: true, scrub: 1, anticipatePin: 1, onUpdate(s) { const i = Math.min(n - 1, Math.floor(s.progress * n + 0.001)); cur.textContent = String(i + 1).padStart(2, '0'); bar.style.setProperty('--p', s.progress); } } });
+    // phones and other touch devices get a lighter crossfade (no clip-path mask, smaller scale) to avoid GPU flicker
+    const phone = innerWidth <= 700 || matchMedia('(pointer:coarse)').matches;
+    const tl = gsap.timeline({ scrollTrigger: { trigger: fly, start: 'top top', end: () => '+=' + (n * 100) + '%', pin: true, scrub: phone ? 0.6 : 1, anticipatePin: 1, onUpdate(s) { const i = Math.min(n - 1, Math.floor(s.progress * n + 0.001)); cur.textContent = String(i + 1).padStart(2, '0'); bar.style.setProperty('--p', s.progress); } } });
+    if (phone) scenes.forEach((s, i) => { s.style.clipPath = 'none'; if (i) s.style.opacity = 0; });
     for (let i = 0; i < n - 1; i++) {
       const at = i * (step + hold) + hold;
-      tl.to(scenes[i].querySelector('img'), { scale: 1.7, duration: step, ease: 'power2.in' }, at)
-        .to(scenes[i], { opacity: 0, duration: step * 0.55, ease: 'power1.in' }, at + step * 0.45)
-        .fromTo(scenes[i + 1], { clipPath: 'circle(0% at 50% 55%)', opacity: 1 }, { clipPath: 'circle(85% at 50% 55%)', duration: step, ease: 'power2.inOut' }, at)
-        .fromTo(scenes[i + 1].querySelector('img'), { scale: 1.35 }, { scale: 1, duration: step, ease: 'power2.out' }, at)
-        .to(caps[i], { opacity: 0, y: -30, duration: step * 0.4, ease: 'power2.in' }, at)
+      tl.to(scenes[i].querySelector('img'), { scale: phone ? 1.3 : 1.7, duration: step, ease: 'power2.in' }, at)
+        .to(scenes[i], { opacity: 0, duration: step * 0.55, ease: 'power1.in' }, at + step * 0.45);
+      if (phone) {
+        tl.fromTo(scenes[i + 1], { opacity: 0 }, { opacity: 1, duration: step * 0.6, ease: 'power1.out' }, at + step * 0.3)
+          .fromTo(scenes[i + 1].querySelector('img'), { scale: 1.12 }, { scale: 1, duration: step, ease: 'power2.out' }, at);
+      } else {
+        tl.fromTo(scenes[i + 1], { clipPath: 'circle(0% at 50% 55%)', opacity: 1 }, { clipPath: 'circle(85% at 50% 55%)', duration: step, ease: 'power2.inOut' }, at)
+          .fromTo(scenes[i + 1].querySelector('img'), { scale: 1.35 }, { scale: 1, duration: step, ease: 'power2.out' }, at);
+      }
+      tl.to(caps[i], { opacity: 0, y: -30, duration: step * 0.4, ease: 'power2.in' }, at)
         .fromTo(caps[i + 1], { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: step * 0.5, ease: 'power3.out' }, at + step * 0.5);
     }
     tl.to({}, { duration: hold });
