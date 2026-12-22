@@ -177,9 +177,21 @@ def patch_existing(name, active):
     s = re.sub(r'<div class="panel" id="panel"[\s\S]*?</form>\s*</div>\s*</div>', lambda m: panel(), s, count=1)
     path.write_text(s)
 
+def stamp_assets():
+    """Version the stylesheet and script URLs so browsers never keep a stale copy after a deploy."""
+    import hashlib
+    v = hashlib.sha1((ROOT / 'styles.css').read_bytes() + (ROOT / 'main.js').read_bytes()).hexdigest()[:8]
+    for f in list(ROOT.glob('*.html')) + list(ROOT.glob('products/*.html')):
+        t = f.read_text()
+        t = re.sub(r'(href=")((?:\.\./)?styles\.css)(?:\?v=[0-9a-f]+)?(")', lambda m: f'{m.group(1)}{m.group(2)}?v={v}{m.group(3)}', t)
+        t = re.sub(r'(src=")((?:\.\./)?main\.js)(?:\?v=[0-9a-f]+)?(")', lambda m: f'{m.group(1)}{m.group(2)}?v={v}{m.group(3)}', t)
+        f.write_text(t)
+    return v
+
 if __name__ == '__main__':
     for i, p in enumerate(P):
         (ROOT / 'products' / f"{p['slug']}.html").write_text(product_page(i, p))
     (ROOT / 'products.html').write_text(products_index())
     patch_existing('index.html', 'home'); patch_existing('career.html', 'career')
-    print('built', len(P), 'product pages + products.html; patched index.html and career.html')
+    v = stamp_assets()
+    print('built', len(P), 'product pages + products.html; patched index.html and career.html; asset version', v)
